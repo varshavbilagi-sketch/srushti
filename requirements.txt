@@ -1,0 +1,6 @@
+streamlit
+earthengine-api
+geemap
+streamlit-folium
+plotly
+pandas
